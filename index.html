@@ -1,0 +1,200 @@
+Html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenGrow — Fertilizers Marketplace</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">GG</div>
+          <div>
+            <h1 class="brand-title">GreenGrow</h1>
+            <p class="brand-sub">Quality fertilizers — farm to field</p>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#catalog">Catalog</a>
+          <a href="#how">How to order</a>
+          <a href="#contact">Contact</a>
+          <a class="btn primary" href="#contact">Get Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h2>Nutrition that grows yield — trusted by farmers</h2>
+          <p class="lead">Bulk & retail fertilizers, soil-specific blends, and expert agronomy support. Fast delivery, safe packaging, transparent pricing.</p>
+
+          <form class="search" role="search" onsubmit="return false;">
+            <input type="search" placeholder="Search fertilizer, NPK ratio, crop or brand" aria-label="Search fertilizers">
+            <select aria-label="Crop">
+              <option value="">All crops</option>
+              <option value="rice">Rice</option>
+              <option value="wheat">Wheat</option>
+              <option value="maize">Maize</option>
+            </select>
+            <button class="btn accent">Search</button>
+          </form>
+
+          <ul class="hero-stats" aria-hidden="true">
+            <li><strong>600+</strong><span>Products</span></li>
+            <li><strong>120</strong><span>Local suppliers</span></li>
+            <li><strong>99%</strong><span>On-time delivery</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-image" role="img" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- CATALOG + SIDEBAR -->
+    <main class="container main-grid" id="catalog">
+      <aside class="sidebar" aria-label="Filters">
+        <h3>Filters</h3>
+
+        <div class="filter-group">
+          <label>Category</label>
+          <select>
+            <option>All</option>
+            <option>NPK Blends</option>
+            <option>Urea</option>
+            <option>Organic</option>
+            <option>Micronutrients</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Price range (₹)</label>
+          <input type="range" min="100" max="5000" value="2000" />
+        </div>
+
+        <div class="filter-group">
+          <label>Pack size</label>
+          <select>
+            <option>Any</option>
+            <option>1 kg</option>
+            <option>10 kg</option>
+            <option>50 kg</option>
+            <option>Bulk (ton)</option>
+          </select>
+        </div>
+
+        <div class="sidebar-cta">
+          <a class="btn" href="#contact">Request Samples</a>
+          <a class="btn primary" href="#contact">Get Bulk Quote</a>
+        </div>
+      </aside>
+
+      <section class="catalog" aria-label="Product catalog">
+        <div class="catalog-head">
+          <h2>Featured fertilizers</h2>
+          <p class="muted">High-quality blends for every crop and soil type.</p>
+        </div>
+
+        <div class="grid">
+          <!-- Product card -->
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80" alt="NPK 20-20-20 fertilizer bag">
+            <div class="card-body">
+              <h3>NPK 20-20-20</h3>
+              <p class="desc">Balanced NPK blend — ideal for fruiting and flowering crops.</p>
+              <div class="card-meta">
+                <div class="price">₹1,250 / 50 kg</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1549187774-b4e9b0445b2d?auto=format&fit=crop&w=1200&q=80" alt="Urea sacks stacked">
+            <div class="card-body">
+              <h3>Urea 46%</h3>
+              <p class="desc">High-nitrogen fertiliser for leafy growth — best for early-stage crops.</p>
+              <div class="card-meta">
+                <div class="price">₹980 / 50 kg</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1603570415251-0e2d8a9d9f2a?auto=format&fit=crop&w=1200&q=80" alt="Organic compost in sack">
+            <div class="card-body">
+              <h3>Organic Compost</h3>
+              <p class="desc">Slow-release organic matter — improves soil structure & microbial life.</p>
+              <div class="card-meta">
+                <div class="price">₹450 / 25 kg</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1581091870622-3f4a0fdf0d9e?auto=format&fit=crop&w=1200&q=80" alt="Micronutrient mix">
+            <div class="card-body">
+              <h3>Micronutrient Mix</h3>
+              <p class="desc">Fe, Zn, Mn blend for correcting deficiencies and boosting yields.</p>
+              <div class="card-meta">
+                <div class="price">₹1,950 / 25 kg</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1590502593749-8a2c5d4b5c6b?auto=format&fit=crop&w=1200&q=80" alt="Compound NPK fertilizer">
+            <div class="card-body">
+              <h3>Compound NPK 12-32-16</h3>
+              <p class="desc">Phosphorus-rich blend — great for root development and transplanting.</p>
+              <div class="card-meta">
+                <div class="price">₹1,380 / 50 kg</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="photo" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80" alt="Liquid fertilizer bottle">
+            <div class="card-body">
+              <h3>Liquid Seaweed</h3>
+              <p class="desc">Foliar feed for stress tolerance and growth stimulant.</p>
+              <div class="card-meta">
+                <div class="price">₹480 / litre</div>
+                <a class="btn" href="#contact">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-inner">
+        <div>
+          <strong>GreenGrow</strong> — trusted fertilizers & agronomy support.
+          <div class="muted">Email: sales@greengrow.example · Phone: +91 98765 43210</div>
+        </div>
+        <div class="footer-actions">
+          <a class="btn" href="#catalog">View Catalog</a>
+          <a class="btn primary" href="#contact">Request Quote</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
